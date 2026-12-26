@@ -1,14 +1,14 @@
 {
- "serial": 1798302599,
+ "serial": 1798303376,
  "items": [
   {
    "type": "app",
    "id": "com.bikedash",
    "name": "MediaNav",
-   "versionCode": 56,
-   "version": "10.2",
+   "versionCode": 57,
+   "version": "10.3",
    "file": "MediaNav.apk",
-   "sha256": "eaf328ab08d1d158da025dbd640de8303e3d0ed48ac35b02698a8c9b3b7711d8"
+   "sha256": "228e34c109ed03d6603625416aa9be5cf3d80902a8c4ec566db0a0d91e3791e2"
   },
   {
    "type": "app",
@@ -44,7 +44,7 @@
    "versionCode": 20,
    "version": "3.14",
    "file": "a14_bluetooth_receiver.zip",
-   "sha256": "814dbf3560795cf8b7b5319ea6ec969fbb857063995e07a507c5437f78db6fcd"
+   "sha256": "e25fa306251feaf025ac7cb9928364a92c87586cfaf659592827438d2a02e090"
   }
  ]
 }
