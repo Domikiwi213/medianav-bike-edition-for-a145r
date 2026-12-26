@@ -1,14 +1,14 @@
 {
- "serial": 1798304323,
+ "serial": 1798304673,
  "items": [
   {
    "type": "app",
    "id": "com.bikedash",
    "name": "MediaNav",
-   "versionCode": 58,
-   "version": "10.4",
+   "versionCode": 59,
+   "version": "10.5",
    "file": "MediaNav.apk",
-   "sha256": "342b3f2f4fe444aded1e66bc9d94b038b691b16763a2d46fbb6939a00e0a115d"
+   "sha256": "b64a400d534227ba5c8135b8b03f3483a481b062ca116a8b12cffe3c2a451ef0"
   },
   {
    "type": "app",
@@ -26,16 +26,16 @@
    "versionCode": 2,
    "version": "1.1",
    "file": "ridedash_calls.zip",
-   "sha256": "5bd358bb2760ac508ec4053e325bf3d9f09d4b31013d2f11053863d4c33cd733"
+   "sha256": "278701bc5734c739bb4922d29e940a5bd421cb72b44426398152dbecb2b84602"
   },
   {
    "type": "module",
    "id": "ridedash_extras",
    "name": "Extras module",
-   "versionCode": 8,
-   "version": "1.7",
+   "versionCode": 9,
+   "version": "1.8",
    "file": "ridedash_extras.zip",
-   "sha256": "d04636ec18509c043eb0c47bb954cfb2bced7c0bcb1de6df4b0b800a019a2290"
+   "sha256": "7f423c7553390819c5c8cf21775e52f32eccba2473f97727faf9f0c4e0b87de1"
   },
   {
    "type": "module",
