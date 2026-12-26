@@ -1,0 +1,50 @@
+{
+ "serial": 1798304673,
+ "items": [
+  {
+   "type": "app",
+   "id": "com.bikedash",
+   "name": "MediaNav",
+   "versionCode": 59,
+   "version": "10.5",
+   "file": "MediaNav.apk",
+   "sha256": "b64a400d534227ba5c8135b8b03f3483a481b062ca116a8b12cffe3c2a451ef0"
+  },
+  {
+   "type": "app",
+   "id": "com.medianav.updater",
+   "name": "Updater",
+   "versionCode": 2,
+   "version": "1.1",
+   "file": "MediaNavUpdater.apk",
+   "sha256": "74cd333995970d0491e61f1f23cea12eaa50ee3b75ca7bd2c831b401d563fdf2"
+  },
+  {
+   "type": "module",
+   "id": "ridedash_calls",
+   "name": "Calls module",
+   "versionCode": 2,
+   "version": "1.1",
+   "file": "ridedash_calls.zip",
+   "sha256": "278701bc5734c739bb4922d29e940a5bd421cb72b44426398152dbecb2b84602"
+  },
+  {
+   "type": "module",
+   "id": "ridedash_extras",
+   "name": "Extras module",
+   "versionCode": 9,
+   "version": "1.8",
+   "file": "ridedash_extras.zip",
+   "sha256": "7f423c7553390819c5c8cf21775e52f32eccba2473f97727faf9f0c4e0b87de1"
+  },
+  {
+   "type": "module",
+   "id": "a14_bluetooth_receiver",
+   "name": "Bluetooth module",
+   "versionCode": 21,
+   "version": "3.15",
+   "file": "a14_bluetooth_receiver.zip",
+   "sha256": "97a2941ac7b0dcce23e5183a1b82067aa5e37271fecd5751c38a0dae6b23e7ef"
+  }
+ ]
+}
